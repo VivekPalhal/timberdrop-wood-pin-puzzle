@@ -1,0 +1,105 @@
+import { MarbleSkinDef, MarbleSkinId } from '../types/game';
+
+export const MARBLE_SKINS: MarbleSkinDef[] = [
+  {
+    id: 'classic',
+    name: 'Crimson Lacquer',
+    materialTag: 'Lacquer',
+    description: 'Hand-polished workshop lacquer sphere with ivory equator bands.',
+    cost: 0,
+    colors: {
+      highlight: '#FDA4AF',
+      mid: '#E11D48',
+      shadow: '#881337',
+      rim: '#2A1206',
+      stripe: 'rgba(255, 255, 255, 0.42)',
+      trailRgb: '253, 164, 175',
+      motePalette: ['#FECDD3', '#FDA4AF', '#FDE68A', '#E6A862'],
+    },
+  },
+  {
+    id: 'carved-wood',
+    name: 'Burl Heartwood',
+    materialTag: 'Wooden',
+    description: 'Lathe-turned walnut and honey-oak sphere with concentric growth rings.',
+    cost: 30,
+    colors: {
+      highlight: '#FDE68A',
+      mid: '#B45309',
+      shadow: '#451A03',
+      rim: '#231208',
+      stripe: 'rgba(69, 26, 3, 0.55)',
+      trailRgb: '217, 155, 78',
+      motePalette: ['#FDE68A', '#E6A862', '#C8803F', '#8B5428'],
+    },
+  },
+  {
+    id: 'chrome-steel',
+    name: 'Mirror Anvil Steel',
+    materialTag: 'Metallic',
+    description: 'Heavy forged ball-bearing steel with high-contrast specular chrome reflection.',
+    cost: 45,
+    colors: {
+      highlight: '#F8FAFC',
+      mid: '#64748B',
+      shadow: '#0F172A',
+      rim: '#1E293B',
+      stripe: 'rgba(226, 232, 240, 0.65)',
+      trailRgb: '203, 213, 225',
+      motePalette: ['#F8FAFC', '#E2E8F0', '#94A3B8', '#38BDF8'],
+    },
+  },
+  {
+    id: 'sea-glass',
+    name: 'Artisan Sea Glass',
+    materialTag: 'Glass',
+    description: 'Translucent blown aquamarine glass marble with internal caustic bubbles.',
+    cost: 55,
+    colors: {
+      highlight: '#CCFBF1',
+      mid: '#14B8A6',
+      shadow: '#115E59',
+      rim: '#0F766E',
+      stripe: 'rgba(240, 253, 250, 0.62)',
+      trailRgb: '94, 234, 212',
+      motePalette: ['#CCFBF1', '#5EEAD4', '#99F6E4', '#FFF8EE'],
+    },
+  },
+  {
+    id: 'royal-brass',
+    name: 'Gilded Clockwork Brass',
+    materialTag: 'Metallic',
+    description: 'Burnished workshop brass sphere with engraved meridian rings.',
+    cost: 65,
+    colors: {
+      highlight: '#FEF08A',
+      mid: '#EAB308',
+      shadow: '#713F12',
+      rim: '#422006',
+      stripe: 'rgba(254, 249, 195, 0.58)',
+      trailRgb: '250, 204, 21',
+      motePalette: ['#FEF08A', '#FACC15', '#F59E0B', '#FFF8EE'],
+    },
+  },
+  {
+    id: 'ember-glow',
+    name: 'Luminous Forge Ember',
+    materialTag: 'Glowing',
+    description: 'Radiant hearth-forged core that casts a warm golden-emerald luminescence.',
+    cost: 80,
+    colors: {
+      highlight: '#ECFCCB',
+      mid: '#22C55E',
+      shadow: '#14532D',
+      rim: '#86EFAC',
+      stripe: 'rgba(220, 252, 231, 0.8)',
+      trailRgb: '74, 222, 128',
+      motePalette: ['#DCFCE7', '#86EFAC', '#4ADE80', '#FACC15'],
+      glowHex: '#4ADE80',
+    },
+  },
+];
+
+export function getMarbleSkinById(id?: MarbleSkinId): MarbleSkinDef {
+  return MARBLE_SKINS.find((s) => s.id === id) || MARBLE_SKINS[0];
+}

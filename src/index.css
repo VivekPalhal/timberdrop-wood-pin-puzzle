@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fredoka', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #24150E;
+    color: #FFF8EE;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom tactile wood plank & workshop surfaces */
+.wood-bg-pattern {
+  background-color: #C8965A;
+  background-image: 
+    repeating-linear-gradient(
+      90deg,
+      rgba(92, 51, 23, 0.08) 0px,
+      rgba(92, 51, 23, 0.08) 2px,
+      transparent 2px,
+      transparent 96px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 235, 205, 0.07) 0px,
+      rgba(120, 68, 33, 0.06) 40px,
+      rgba(255, 235, 205, 0.07) 80px
+    ),
+    linear-gradient(180deg, #D5A368 0%, #B88349 100%);
+}
+
+.wood-panel-dark {
+  background: linear-gradient(180deg, #4A2C18 0%, #361F10 100%);
+  border: 3px solid #231208;
+  box-shadow: inset 0 2px 0 rgba(255, 224, 178, 0.18), 0 6px 14px rgba(0, 0, 0, 0.45);
+}
+
+.wood-panel-warm {
+  background: linear-gradient(180deg, #8B5428 0%, #6E3F19 100%);
+  border: 3px solid #3E210B;
+  box-shadow: inset 0 2px 0 rgba(255, 232, 196, 0.28), 0 5px 0 #3E210B, 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.wood-btn-green {
+  background: linear-gradient(180deg, #52C43B 0%, #379B23 100%);
+  border: 3px solid #1E5D11;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 5px 0 #1E5D11, 0 8px 14px rgba(0, 0, 0, 0.35);
+}
+
+.wood-btn-green:active {
+  transform: translateY(3px);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.25), 0 2px 0 #1E5D11, 0 3px 6px rgba(0, 0, 0, 0.35);
+}
+
+.wood-btn-amber {
+  background: linear-gradient(180deg, #F5A623 0%, #D47E0F 100%);
+  border: 3px solid #6E3B04;
+  box-shadow: inset 0 2px 0 rgba(255, 243, 210, 0.4), 0 5px 0 #6E3B04, 0 8px 14px rgba(0, 0, 0, 0.35);
+}
+
+.wood-btn-amber:active {
+  transform: translateY(3px);
+  box-shadow: inset 0 2px 0 rgba(255, 243, 210, 0.3), 0 2px 0 #6E3B04, 0 3px 6px rgba(0, 0, 0, 0.35);
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "TimberDrop: Wood Pin Puzzle",
+  "description": "A tactile HTML5 physics puzzle game powered by Matter.js where players pull wooden pins in the right sequence to guide marbles down carved oak planks into the target cup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
